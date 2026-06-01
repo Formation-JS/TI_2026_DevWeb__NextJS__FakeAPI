@@ -1,0 +1,16 @@
+{
+  "name": "demo-next-webapi",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Della duck",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server-auth db.json --port=8082"
+  },
+  "dependencies": {
+    "json-server": "0.17.4",
+    "json-server-auth": "2.1.0"
+  }
+}

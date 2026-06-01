@@ -1,0 +1,182 @@
+{
+  "users": [
+    {
+      "email": "della.duck@demo.be",
+      "password": "$2a$10$740eBu65.qoe3wXRyjTeIuaxfgbsX7BuR9ou52j7pihoC41hxHIla",
+      "id": 1
+    },
+    {
+      "email": "test@demo.be",
+      "password": "$2a$10$aXSIE2MGrr6s5DqNRA2wj.Edq0EW2KuPa0RaFO5P8bm18NT8HipNO",
+      "id": 2
+    }
+  ],
+  "artist": [
+    {
+      "id": 1,
+      "firstName": "René",
+      "lastName": "Magritte",
+      "birthDate": "1898-11-21",
+      "deathDate": "1967-08-15",
+      "origin": "Belgique",
+      "categories": [
+        "surréalisme",
+        "peinture"
+      ]
+    },
+    {
+      "id": 2,
+      "firstName": "James",
+      "lastName": "Ensor",
+      "birthDate": "1860-04-13",
+      "deathDate": "1949-11-19",
+      "origin": "Belgique",
+      "categories": [
+        "expressionnisme",
+        "symbolisme",
+        "peinture"
+      ]
+    },
+    {
+      "id": 3,
+      "firstName": "Paul",
+      "lastName": "Delvaux",
+      "birthDate": "1897-09-23",
+      "deathDate": "1994-07-20",
+      "origin": "Belgique",
+      "categories": [
+        "surréalisme",
+        "peinture"
+      ]
+    },
+    {
+      "id": 5,
+      "firstName": "Ferdinand",
+      "lastName": "Hodler",
+      "birthDate": "1853-03-14",
+      "deathDate": "1918-05-19",
+      "origin": "Suisse",
+      "categories": [
+        "symbolisme",
+        "réalisme",
+        "peinture"
+      ]
+    },
+    {
+      "id": 6,
+      "firstName": "Paul",
+      "lastName": "Klee",
+      "birthDate": "1879-12-18",
+      "deathDate": "1940-06-29",
+      "origin": "Suisse",
+      "categories": [
+        "expressionnisme",
+        "surréalisme",
+        "abstraction",
+        "peinture"
+      ]
+    },
+    {
+      "id": 7,
+      "firstName": "Utagawa",
+      "lastName": "Hiroshige",
+      "birthDate": "1797-01-01",
+      "deathDate": "1858-10-12",
+      "origin": "Japon",
+      "categories": [
+        "ukiyo-e",
+        "gravure",
+        "peinture"
+      ]
+    },
+    {
+      "id": 8,
+      "firstName": "Katsushika",
+      "lastName": "Hokusai",
+      "birthDate": "1760-10-31",
+      "deathDate": "1849-05-10",
+      "origin": "Japon",
+      "categories": [
+        "ukiyo-e",
+        "gravure",
+        "peinture"
+      ]
+    },
+    {
+      "id": 9,
+      "firstName": "Yayoi",
+      "lastName": "Kusama",
+      "birthDate": "1929-03-22",
+      "deathDate": null,
+      "origin": "Japon",
+      "categories": [
+        "art contemporain",
+        "avant-garde",
+        "peinture"
+      ]
+    },
+    {
+      "id": 10,
+      "firstName": "Sandro",
+      "lastName": "Botticelli",
+      "birthDate": "1445-03-01",
+      "deathDate": "1510-05-17",
+      "origin": "Italie",
+      "categories": [
+        "renaissance",
+        "peinture"
+      ]
+    },
+    {
+      "id": 11,
+      "firstName": "Leonardo",
+      "lastName": "da Vinci",
+      "birthDate": "1452-04-15",
+      "deathDate": "1519-05-02",
+      "origin": "Italie",
+      "categories": [
+        "renaissance",
+        "peinture"
+      ]
+    },
+    {
+      "id": 12,
+      "firstName": "Michelangelo",
+      "lastName": "Buonarroti",
+      "birthDate": "1475-03-06",
+      "deathDate": "1564-02-18",
+      "origin": "Italie",
+      "categories": [
+        "renaissance",
+        "peinture",
+        "sculpture"
+      ]
+    },
+    {
+      "id": 13,
+      "firstName": "Amedeo",
+      "lastName": "Modigliani",
+      "birthDate": "1884-07-12",
+      "deathDate": "1920-01-24",
+      "origin": "Italie",
+      "categories": [
+        "expressionnisme",
+        "modernisme",
+        "peinture"
+      ]
+    },
+    {
+      "id": 14,
+      "firstName": "Mimmo",
+      "lastName": "Paladino",
+      "birthDate": "1948-12-18",
+      "deathDate": null,
+      "origin": "Italie",
+      "categories": [
+        "trans-avant-garde",
+        "art contemporain",
+        "peinture"
+      ]
+    }
+  ]
+}
